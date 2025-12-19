@@ -1,0 +1,543 @@
+/* ================= GOOGLE FONT ================= */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* ================= GLOBAL ================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(-45deg, #0f172a, #1e293b, #0ea5e9, #6366f1);
+  background-size: 400% 400%;
+  animation: bgMove 14s ease infinite;
+  color: #1f2933;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(12px);
+  z-index: 1000;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding: 15px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #38bdf8;
+  left: 0;
+  bottom: -4px;
+  transition: 0.3s;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+.nav-btn {
+  background: #22c55e;
+  padding: 6px 16px;
+  border-radius: 20px;
+  color: white !important;
+}
+
+.nav-btn.outline {
+  background: transparent;
+  border: 2px solid #22c55e;
+}
+
+/* ================= HERO ================= */
+.hero {
+  min-height: 100vh;
+  padding-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(18px);
+  padding: 60px 40px;
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.4);
+  animation: fadeUp 1.2s ease;
+  color: white;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* IMAGE FIX */
+.image-wrapper {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  padding: 6px;
+  background: linear-gradient(135deg, #22c55e, #0ea5e9, #6366f1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+  display: block;
+}
+
+
+/* ================= HERO TEXT ================= */
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.subtitle {
+  margin-top: 8px;
+  opacity: 0.9;
+}
+
+.tagline {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #e5e7eb;
+}
+
+/* ================= HERO BUTTONS ================= */
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.btn.primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(34,197,94,0.6);
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.btn.secondary:hover {
+  background: white;
+  color: #0f172a;
+}
+
+/* ================= SECTIONS ================= */
+.section {
+  padding: 80px 30px;
+  background: white;
+}
+
+.section.bg {
+  background: #f1f5f9;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #1e3a8a;
+}
+
+/* ================= ABOUT SECTION ================= */
+
+.about-section {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+}
+
+.about-card {
+  max-width: 800px;
+  margin: 40px auto 0;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 30px 35px;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  line-height: 1.8;
+  transition: all 0.4s ease;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(56, 189, 248, 0.35);
+}
+
+.about-card p {
+  margin-bottom: 12px;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* ================= SKILLS SECTION ================= */
+
+.skills-section {
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* Skill Card */
+.skill-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover lift + glow */
+.skill-card:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 25px 45px rgba(14, 165, 233, 0.35);
+}
+
+/* Gradient shine on hover */
+.skill-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(56, 189, 248, 0.25),
+    transparent
+  );
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.skill-card:hover::before {
+  opacity: 1;
+}
+
+/* Skill Icon */
+.skill-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+  transition: transform 0.4s ease;
+}
+
+.skill-card:hover .skill-icon {
+  transform: rotate(10deg) scale(1.2);
+}
+
+/* Skill Name */
+.skill-card h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 10px 0;
+  color: #0f172a;
+  letter-spacing: 0.5px;
+}
+
+/* Progress Bar */
+.skill-bar {
+  width: 100%;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.skill-fill {
+  height: 100%;
+  border-radius: 20px;
+  animation: fillBar 1.5s ease forwards;
+}
+
+/* Individual skills */
+.skill-fill.html {
+  width: 90%;
+  background: linear-gradient(90deg, #f97316, #fb923c);
+}
+
+.skill-fill.css {
+  width: 85%;
+  background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+}
+
+.skill-fill.js {
+  width: 75%;
+  background: linear-gradient(90deg, #facc15, #eab308);
+}
+
+.skill-fill.react {
+  width: 70%;
+  background: linear-gradient(90deg, #22d3ee, #06b6d4);
+}
+
+/* Percentage text */
+.skill-card span {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+/* Progress animation */
+@keyframes fillBar {
+  from {
+    width: 0;
+  }
+}
+
+/* ================= PROJECTS SECTION ================= */
+
+.projects-section {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* Project Card */
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.4s ease;
+  transform: translateY(30px);
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.project-card:nth-child(1) { animation-delay: 0.2s; }
+.project-card:nth-child(2) { animation-delay: 0.4s; }
+.project-card:nth-child(3) { animation-delay: 0.6s; }
+
+/* Hover glow effect */
+.project-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(56, 189, 248, 0.25), transparent);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.project-card:hover::before {
+  opacity: 1;
+}
+
+.project-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 25px 60px rgba(56, 189, 248, 0.35);
+}
+
+/* Title */
+.project-card h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+  color: #38bdf8;
+}
+
+/* Description */
+.project-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+/* Tech stack */
+.project-tech {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.project-tech span {
+  background: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* Buttons */
+.project-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.project-btn {
+  padding: 8px 16px;
+  border-radius: 25px;
+  background: #22c55e;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.project-btn.outline {
+  background: transparent;
+  border: 1px solid #22c55e;
+  color: #22c55e;
+}
+
+.project-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.4);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ================= CONTACT SECTION ================= */
+
+/* ================= CONTACT EXTRA EFFECTS ================= */
+
+/* Smooth row hover animation */
+.contact-table tr {
+  transition: all 0.35s ease;
+}
+
+.contact-table tr:hover {
+  background: rgba(56, 189, 248, 0.18);
+  transform: translateX(6px);
+}
+
+/* First column (icon + label) */
+.contact-table td:first-child {
+  font-weight: 600;
+  color: #38bdf8;
+  letter-spacing: 0.4px;
+}
+
+/* Contact links */
+.contact-table a {
+  color: #e5e7eb;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Underline animation */
+.contact-table a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background: #22c55e;
+  transition: width 0.3s ease;
+}
+
+.contact-table a:hover::after {
+  width: 100%;
+}
+
+/* Hover color change */
+.contact-table a:hover {
+  color: #22c55e;
+}
+
+/* LinkedIn specific glow (auto applies) */
+.contact-table tr:hover td:first-child {
+  text-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+}
+
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
